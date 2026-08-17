@@ -1,4 +1,9 @@
+
+@import "konsta/react/theme.css";
+
 @import "tailwindcss";
+
+/*@source "../node_modules/konsta";*/
 
 :root {
   --background: #ffffff;
